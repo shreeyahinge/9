@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>User Session Counter</title>
+
+    <style>
+        body{
+            font-family: Arial;
+            text-align:center;
+            margin-top:100px;
+        }
+
+        button{
+            padding:10px 20px;
+            font-size:18px;
+        }
+
+        #count{
+            color:blue;
+            font-size:25px;
+            font-weight:bold;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>User Login Session Counter</h1>
+
+    <h2>Logged In Users: <span id="count">0</span></h2>
+
+    <button onclick="loginUser()">Login</button>
+
+    <script>
+
+        let users = 0;
+
+        function loginUser()
+        {
+            users++;
+
+            document.getElementById("count").innerHTML = users;
+
+            alert("User Logged In Successfully!");
+        }
+
+    </script>
+
+</body>
+</html>
